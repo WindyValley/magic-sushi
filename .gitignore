@@ -36,3 +36,5 @@ desktop.ini
 # --- Logs ---
 *.log
 *.hprof
+# OpenViking 本机记忆空间配置（设备相关，不入库）
+.openviking/
